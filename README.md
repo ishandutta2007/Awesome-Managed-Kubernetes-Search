@@ -50,31 +50,31 @@ The global enterprise search and vector database market is estimated at **$5.5B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub_Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   Lightning-fast, typo-tolerant, RESTful search engine with official Kubernetes Helm charts for self-hosted deployments. **Best for**: teams wanting instant, developer-friendly full-text and hybrid search on Kubernetes.
 
-- **[Milvus](https://github.com/milvus-io/milvus)** [![GitHub stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers)  
+- **[Milvus](https://github.com/milvus-io/milvus)** [![GitHub_Stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers)  
   Cloud-native, distributed vector database built for scalable similarity search and AI applications, deployable on Kubernetes via Helm or the Milvus Operator. **Best for**: teams running large-scale RAG and embedding workloads on Kubernetes.
 
-- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub_Stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
   Apache-2.0 Rust-based vector database with filtering support, deployable on Kubernetes with the official Helm chart. **Best for**: teams wanting high-performance vector search on Kubernetes without managed-service pricing.
 
-- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub_Stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
   Open-source (GPL-3) typo-tolerant search engine that can be self-hosted on Kubernetes without the managed cloud. **Best for**: teams wanting Algolia-like search on their own Kubernetes infrastructure.
 
-- **[Weaviate](https://github.com/weaviate/weaviate)** [![GitHub stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social&color=white)](https://github.com/weaviate/weaviate/stargazers)  
+- **[Weaviate](https://github.com/weaviate/weaviate)** [![GitHub_Stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social&color=white)](https://github.com/weaviate/weaviate/stargazers)  
   Open-source AI-native vector database supporting hybrid search, multi-tenancy, and official Kubernetes Helm deployments. **Best for**: teams wanting modular vector + keyword search on self-managed Kubernetes.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Community-driven, Apache-2.0 search and analytics suite—the engine beneath OpenSearch Kubernetes Operator. **Best for**: teams wanting a permissively licensed search backbone with Kubernetes operator support.
 
-- **[Elastic Cloud on Kubernetes (ECK)](https://github.com/elastic/cloud-on-k8s)** [![GitHub stars](https://img.shields.io/github/stars/elastic/cloud-on-k8s?style=social&color=white)](https://github.com/elastic/cloud-on-k8s/stargazers)  
+- **[Elastic Cloud on Kubernetes (ECK)](https://github.com/elastic/cloud-on-k8s)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/cloud-on-k8s?style=social&color=white)](https://github.com/elastic/cloud-on-k8s/stargazers)  
   Official Kubernetes operator for Elastic Stack—automates deployment, certificate management, rolling upgrades, scaling, and configuration of Elasticsearch, Kibana, APM Server, Beats, Elastic Agent, and Logstash (requires Kubernetes 1.32+ or OpenShift 4.16+). **Best for**: teams running Elasticsearch on Kubernetes wanting automated lifecycle management.
 
-- **[OpenSearch Kubernetes Operator](https://github.com/opensearch-project/opensearch-k8s-operator)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/opensearch-k8s-operator?style=social&color=white)](https://github.com/opensearch-project/opensearch-k8s-operator/stargazers)  
+- **[OpenSearch Kubernetes Operator](https://github.com/opensearch-project/opensearch-k8s-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/opensearch-k8s-operator?style=social&color=white)](https://github.com/opensearch-project/opensearch-k8s-operator/stargazers)  
   Open-source Kubernetes operator for OpenSearch and Dashboards with multi-node-pool support, quorum-safe rolling upgrades, online volume expansion, and TLS hot reloading. **Best for**: teams running OpenSearch on Kubernetes wanting automated cluster management.
 
-- **[Milvus Operator](https://github.com/zilliztech/milvus-operator)** [![GitHub stars](https://img.shields.io/github/stars/zilliztech/milvus-operator?style=social&color=white)](https://github.com/zilliztech/milvus-operator/stargazers)  
+- **[Milvus Operator](https://github.com/zilliztech/milvus-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zilliztech/milvus-operator?style=social&color=white)](https://github.com/zilliztech/milvus-operator/stargazers)  
   Kubernetes operator for deploying and managing Milvus standalone and distributed clusters declaratively. **Best for**: platform teams automating Milvus lifecycle operations on Kubernetes.
 
 **Frameworks for building custom systems**: For **Elasticsearch on Kubernetes with automated lifecycle management**, **ECK** provides certificate management, rolling upgrades, scaling, and configuration management—accepting that you operate the Kubernetes cluster and the operator . For **OpenSearch on Kubernetes**, **OpenSearch Kubernetes Operator** provides multi-node-pool support, quorum-safe rolling upgrades, and online volume expansion . For **managed search without Kubernetes operations**, **Typesense Cloud** offers dedicated clusters at **$0.20/hr per node** with no per-record limits . For **managed vector search**, **Qdrant Cloud** provides resource-based hourly billing with a free tier, while **Zilliz Cloud** matches deployment methods to workload economics—capacity-optimized at **~$20/M vectors/month** for most RAG scenarios . **No open-source project matches Algolia's zero-infrastructure hosted search**—Algolia includes infrastructure, performance, and reliability as part of the subscription .
@@ -114,3 +114,12 @@ Let's make Kubernetes search choices more open, operator-aware, and honestly sco
 Thank you for exploring **Awesome-Managed-Kubernetes-Search**! If you found this curated list helpful, please **star, fork, and share** the repository with your team and community.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Managed-Kubernetes-Search&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Managed-Kubernetes-Search_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Managed-Kubernetes-Search_growth.svg">
+  </picture>
+</a>
