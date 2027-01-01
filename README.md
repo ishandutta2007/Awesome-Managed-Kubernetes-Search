@@ -1,6 +1,6 @@
 # Awesome-Managed-Kubernetes-Search
 
-# Top Managed Kubernetes Search Ecosystem
+## Top Managed Kubernetes Search Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Kubernetes Operators, Managed Search Services & Self-Hosted Indexing Engines*  
